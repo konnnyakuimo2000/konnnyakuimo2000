@@ -8,7 +8,7 @@
 
 | Project | 内容 | 技術 | Ver. |
 | :-- | :-- | :-: | :-: |
-| **[NIGHT//SHIFT](https://github.com/konnnyakuimo2000/night-shift)** | 1998年の深夜のオフィスで、社内ネットワークの接続審査とITサポートを担当する30日間のゲーム | <img src="https://skillicons.dev/icons?i=unity,cs&theme=dark" height="28" alt="Unity, C#"> | [![NIGHT//SHIFT 最新リリース](https://img.shields.io/github/v/release/konnnyakuimo2000/night-shift?style=flat-square&label=&color=E9AF2B)](https://github.com/konnnyakuimo2000/night-shift/releases/latest) |
+
 | **[meeting_transcriber](https://github.com/konnnyakuimo2000/meeting_transcriber)** | 音声ファイルから文字起こし、話者識別、議事録生成までを行うWebアプリ | <img src="https://skillicons.dev/icons?i=py,fastapi,pytorch&theme=dark" height="28" alt="Python, FastAPI, PyTorch"> | [![meeting_transcriber 最新リリース](https://img.shields.io/github/v/release/konnnyakuimo2000/meeting_transcriber?style=flat-square&label=&color=E9AF2B)](https://github.com/konnnyakuimo2000/meeting_transcriber/releases/latest) |
 | **[otp-clip](https://github.com/konnnyakuimo2000/otp-clip)** | メールで届くワンタイムパスワードを、自動でクリップボードにコピーする常駐ツール | <img src="https://skillicons.dev/icons?i=py&theme=dark" height="28" alt="Python"> | [![otp-clip 最新リリース](https://img.shields.io/github/v/release/konnnyakuimo2000/otp-clip?style=flat-square&label=&color=E9AF2B)](https://github.com/konnnyakuimo2000/otp-clip/releases/latest) |
 
